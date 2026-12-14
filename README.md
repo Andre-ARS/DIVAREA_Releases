@@ -12,9 +12,9 @@
 
 Nos dois comandos, a prévia de cotas mostra os vértices e os comprimentos dos segmentos. Use **Lados** para ajustar onde cada lado começa e termina antes de confirmar as cotas.
 
-![Prévia animada com dois lotes, ajuste de um vértice e cotas finais](assets/divarea-previa-cotas.gif)
+![Demonstração animada do DIVAREA, da seleção do terreno à criação de três lotes com numeração e áreas](assets/divarea-fluxo-de-divisao.gif)
 
-*Demonstração ilustrativa da revisão de cotas no DIVAREA.*
+*Demonstração ilustrativa da criação de lotes com o DIVAREA.*
 
 ## Instalação
 
